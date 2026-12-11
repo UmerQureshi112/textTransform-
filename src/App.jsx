@@ -12,12 +12,10 @@ const App = () => {
 
   function UpperCase() {
     setText(val.toUpperCase());
-    setval("")
   }
 
   function LowerCase() {
     setText(val.toLowerCase());
-      setval("")
   }
 
   return (
